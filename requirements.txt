@@ -1,2 +1,2 @@
 dragonfly-core==1.77.53
-honeybee-radiance==1.66.319
+honeybee-radiance==1.66.320
